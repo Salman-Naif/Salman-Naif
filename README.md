@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/salman-almuhaysin/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:almuhaysins@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://drive.google.com/file/d/1ZJORBu975aKEYSWYgZh5qjaOhZjT-XI7/view"><img src="https://img.shields.io/badge/Download_CV-2F81F7?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV"></a>
+  <a href="https://drive.google.com/file/d/1h2Chq4eIGWFtX4yi2C4ea6RNkS31zDfB/view"><img src="https://img.shields.io/badge/Download_CV-2F81F7?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV"></a>
   <a href="https://x.com/almuhaysins"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 </p>
 
