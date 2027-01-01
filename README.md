@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/salman-almuhaysin/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:almuhaysins@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://drive.google.com/file/d/1g-Or6WY6FVMR-E2ewbQ6zltiEDErdcRy/view"><img src="https://img.shields.io/badge/Download_CV-2F81F7?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV"></a>
+  <a href="https://drive.google.com/file/d/1XZPPMCaJaq2zK4q1SYRJ5JXcHvLzHczJ/view"><img src="https://img.shields.io/badge/Download_CV-2F81F7?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV"></a>
   <a href="https://x.com/almuhaysins"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 </p>
 
@@ -73,6 +73,7 @@ Bachelor of Science in Software Engineering · Second Class Honors · **GPA 4.4/
 - Gathered and analyzed requirements with academic advisors and students, and led the team to delivery
 - Delivered a bilingual (Arabic/English) system serving **20+ student queries daily** with fast response times
 - Automated workflows with **n8n** and a human approval step, reducing advisors' workload by **40%**
+- Won **1st place** in Jouf University's Three-Minute Thesis (3MT) Competition, Dec 2025
 
 `Requirements Analysis` `Team Leadership` `n8n` `Workflow Automation`
 
